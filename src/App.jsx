@@ -7,6 +7,7 @@ import Shop from "./components/pages/Shop";
 import About from "./components/pages/About";
 import Contacts from "./components/pages/Contacts";
 import Error from "./components/pages/Error";
+import Products from "./components/pages/Products";
 
 function App() {
   const [count, setCount] = useState(0);
@@ -19,6 +20,7 @@ function App() {
           <Route path="/shop" element={<Shop />} />
           <Route path="/about" element={<About />} />
           <Route path="/contacts" element={<Contacts />} />
+          <Route path="/products" element={<Products />} />
           <Route path="*" element={<Error />} />
         </Route>
       </Routes>

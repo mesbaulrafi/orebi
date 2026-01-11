@@ -5,6 +5,8 @@ import { Link } from 'react-router-dom'
 import Flex from '/src/components/Flex'
 import { ImTruck } from "react-icons/im";
 import Refresh from '/src/assets/icons/Refresh'
+import Image from '../Image'
+import BennerImg from '/src/assets/bennerimg.png'
 
 
 
@@ -12,7 +14,10 @@ import Refresh from '/src/assets/icons/Refresh'
 const Benner = () => {
   return (
    <div className="">
-    <div className="bg-[url('/src/assets/BennerBg.jpg')] bg-no-repeat bg-cover bg-center py-[180px]">
+    <div className="">
+      <Link to={'/products'}><Image imgSrc={BennerImg}/></Link>
+    </div>
+    {/* <div className="bg-[url('/src/assets/BennerBg.jpg')] bg-no-repeat bg-cover bg-center py-[180px]">
     <Containar>
       <Flex>
         <div className="flex ">
@@ -26,7 +31,7 @@ const Benner = () => {
       </div>
       </Flex>
     </Containar>
-   </div>
+   </div> */}
    <div className="bg-white border border-[#e7e2e2] py-7">
     <Containar>
       <Flex className={'justify-between '}>
