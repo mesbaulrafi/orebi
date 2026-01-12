@@ -37,7 +37,7 @@ const Products = () => {
             <FaStar /><FaStar /><FaStar /><FaStar /><FaStar />
         </div>
         <p className='text-sm text-[#767676] pl-6'>1 Review</p>
-    </div>
+    </div> 
     <div className="flex pt-5">
         <div className=" flex  ">
             <p className='line-through text-[#767676]'>$88.00</p>
